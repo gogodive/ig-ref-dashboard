@@ -6,7 +6,7 @@
   "category": "프리다이빙",
   "brand": "waterbestie",
   "followers_count": 28151,
-  "fetched_at": "2026-11-07T11:16:02.400934+09:00",
+  "fetched_at": "2026-11-08T10:44:14.322015+09:00",
   "posts": [
     {
       "post_id": "DeOqRyClJel",
@@ -24,7 +24,7 @@
         "likes": 41,
         "comments": 3
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-10-10T10:52:49.206541+09:00",
       "thumb_local": "thumbs/waterbestie/DeOqRyClJel.webp",
       "analysis": {
