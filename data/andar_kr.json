@@ -5,16 +5,91 @@
   "benchmark": "시크릿스",
   "category": "애슬레저",
   "brand": "안다르",
-  "followers_count": 184547,
-  "fetched_at": "2026-11-11T11:08:20.931415+09:00",
+  "followers_count": 188381,
+  "fetched_at": "2026-11-30T17:41:37.515923+09:00",
   "posts": [
+    {
+      "post_id": "DgHnrRpiWTv",
+      "caption": "계절에 관계없이\n나만의 페이스로 이어가는 러닝.\n\n겨울 러닝에 최적화된 기능성 원단으로\n움직이는 내내 따뜻하고 쾌적하게.\n\n거침없는 질주를 위한 \n겨울 필수 러닝웨어,\n프로필 링크를 통해 만나보세요.",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "permalink": "https://www.instagram.com/p/DgHnrRpiWTv/",
+      "thumbnail": "https://instagram.ffsz1-2.fna.fbcdn.net/v/t51.82787-15/926657977_18611367400066902_8596200195258936080_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzM0NzM4MTUyMzA5NTc1Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzA3Mi5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=s3p-ZWTmbpgQ7kNvwFGcVUy&_nc_oc=AdqHEoYTkTePZfRZ0k77DS81yVq92FijCz2_HZOF31pdLlcYko1r0RYldlAlGXyszKE&_nc_zt=23&_nc_ht=instagram.ffsz1-2.fna&_nc_gid=UBgadcr1bRB1EfXgRVSiJw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVxfpYCw8SiyxpgVVxHpBUUOv84dh3y4PbUJ6_jqB6tsw&oe=6B131C87",
+      "video_url": null,
+      "duration": null,
+      "posted_at": "2026-11-24T09:20:02.000Z",
+      "owner": "andar_kr",
+      "coauthors": [],
+      "metrics": {
+        "likes": null,
+        "comments": 0
+      },
+      "frozen": false,
+      "metrics_updated_at": "2026-11-30T17:41:37.515923+09:00",
+      "analysis": {
+        "one_liner": "겨울 러닝 무드 화보 캐러셀로 기능성 원단의 보온·쾌적함을 감성 카피에 담아 시즌 상품을 소개",
+        "hook_type": "비주얼형-압도적 풍경",
+        "analyzed_at": "2026-11-30T17:41:37.515923+09:00"
+      },
+      "thumb_local": "thumbs/andar_kr/DgHnrRpiWTv.webp"
+    },
+    {
+      "post_id": "Df1v3gNlMSM",
+      "caption": "SUNRISE MOTION\n63빌딩 꼭대기에서 마주한 새벽의 서울.\n\n안다르의 에너지를 담은 미디어아트와\n서울 도심의 전경이 어우러진 특별한 아침.",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "permalink": "https://www.instagram.com/p/Df1v3gNlMSM/",
+      "thumbnail": "https://instagram.fsyd13-1.fna.fbcdn.net/v/t39.30808-6/913409544_1464943882459825_6080141147344198589_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjMzOTU0OTY4MjQzODM0MQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTYzOC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=tg5L8Fh0D9AQ7kNvwFMAZI5&_nc_oc=Adq40VCXh6IG1sVogjBep9GmINHCi0QoleGMrDMVWfu6BsFVShFrHG6xFTgAU6wPDXo&_nc_zt=23&_nc_ht=instagram.fsyd13-1.fna&_nc_gid=L_5Yp5gU4vvfwWadko5-Ww&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQVNmwTVs1Fy14VusLXi4-BYuaKkFlDysBW3AYN2j7U0Xw&oe=6B1313B7",
+      "video_url": null,
+      "duration": null,
+      "posted_at": "2026-11-17T10:45:56.000Z",
+      "owner": "andar_kr",
+      "coauthors": [],
+      "metrics": {
+        "likes": 89,
+        "comments": 0
+      },
+      "frozen": false,
+      "metrics_updated_at": "2026-11-30T17:41:37.515923+09:00",
+      "analysis": {
+        "one_liner": "63빌딩 새벽 서울 전경과 브랜드 미디어아트를 결합한 캐러셀로 감성 무드를 노렸으나 참여 장치 부재로 반응 저조",
+        "hook_type": "비주얼형-압도적 풍경",
+        "analyzed_at": "2026-11-30T17:41:37.515923+09:00"
+      },
+      "thumb_local": "thumbs/andar_kr/Df1v3gNlMSM.webp"
+    },
+    {
+      "post_id": "Df1vxrMnBd-",
+      "caption": "SUNRISE MOTION\n\n안다르 앰버서더 지수 (@__jisoo.zip)와 함께한 모닝 바레 클래스.\n\n안다르의 에너지를 담은 미디어아트와\n63 SkyPicnic(@63skypicnic)에서 탁 트인 서울 도심의 전경을 마주하며,\n경쾌한 리듬에 맞춰 몸의 감각을 깨운 순간을 만나보세요.",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "permalink": "https://www.instagram.com/p/Df1vxrMnBd-/",
+      "thumbnail": "https://scontent-mad1-1.cdninstagram.com/v/t39.30808-6/911108400_1464947709126109_4510460599889230539_n.jpg?stp=c0.0.1638.2048a_dst-jpg_e35_s1638x2048_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjMzOTEzOTA0Mzc4NzA3Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTYzOS5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=J5aaPrQRSJYQ7kNvwEiWEE6&_nc_oc=Adqg50h_RS6vhI36zu1lhnZsyllNWImpZcpJafgGH3ix4uW_RzBx7za5R03fqUwewluUWoBQlhgQs9vDxiWAhcl5&_nc_zt=23&_nc_ht=scontent-mad1-1.cdninstagram.com&_nc_gid=ScNPIPLpPxt5pkfa6bDvDA&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUdHZJguCXj8-m4MNM9IUSDm60R8oKqNnF0HARQ8-xxag&oe=6B131110",
+      "video_url": null,
+      "duration": null,
+      "posted_at": "2026-11-17T10:45:08.000Z",
+      "owner": "andar_kr",
+      "coauthors": [],
+      "metrics": {
+        "likes": 164,
+        "comments": 3
+      },
+      "frozen": false,
+      "metrics_updated_at": "2026-11-30T17:41:37.515923+09:00",
+      "analysis": {
+        "one_liner": "63스카이 도심 전경·미디어아트 배경의 앰버서더 모닝 바레 클래스를 캐러셀로 담은 공간 체험형 브랜드 이벤트 기록",
+        "hook_type": "비주얼형-압도적 풍경",
+        "analyzed_at": "2026-11-30T17:41:37.515923+09:00"
+      },
+      "thumb_local": "thumbs/andar_kr/Df1vxrMnBd-.webp"
+    },
     {
       "post_id": "DfZK7sqD1zx",
       "caption": "SUNRISE MOTION BARRE CLASS\n\n도시가 깨어나기 전,\n63빌딩 꼭대기에서 마주하는 고요한 서울의 전경.\n\n서서히 밝아오는 하늘과 일출의 빛을 온전히 느끼며\n몸의 감각을 깨우는 모닝 바레 클래스에 여러분을 초대합니다.\n\n서울을 한눈에 담을 수 있는 특별한 공간 63 SkyPicnic에서\n안다르 앰버서더 지수가 이끄는 에너제틱한 바레를 경험해 보세요.\n\nEVENT INFORMATION\n\n일시 : 2026.11.14 (토)  7:50–10:00 AM\n장소 : 63 SkyPicnic\n(서울 영등포구 63로 50, 63빌딩)\n신청 방법 : 프로필 링크 내 'SUNRISE MOTION' 클릭\n신청 기간 : ~ 11.08(일) 24:00\n당첨자 발표 : 11.09(월) 개별 문자 안내\n\n클래스 참가자에게는 안다르 의류를 포함한 스페셜 기프트를 증정합니다.\n\n아침을 깨우는 첫 움직임, SUNRISE MOTION.\n안다르와 함께 특별한 하루를 시작해 보세요.",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DfZK7sqD1zx/",
-      "thumbnail": "https://scontent-mad1-1.cdninstagram.com/v/t39.30808-6/889971610_1453209963633217_7351586667288826233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ig_cache_key=NDAyNDI5NTgwODcwNjc1OTcxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTYzOC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=VBeOQl28oZQQ7kNvwFdPFfL&_nc_oc=AdpLdXxq4ULrFZA0gw2RdoTmbJYk7rMmiwToNfJfGveWHh2l8fY8CfBsRtNJF8_7BQ0&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mad1-1.cdninstagram.com&_nc_gid=51w7RZ68KEktGcMZKdLxzg&_nc_ss=7a20f&oh=00_AQQQ1_VOWbV_tQlWBMNDRkN4RJHh9bMrV73gfzHLQIWXEQ&oe=6AF99FDF",
+      "thumbnail": "https://instagram.fmxp10-1.fna.fbcdn.net/v/t39.30808-6/889971610_1453209963633217_7351586667288826233_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNDI5NTgwODcwNjc1OTcxMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTYzOC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=laIgtao0VwEQ7kNvwGts7xH&_nc_oc=AdpvlF85oBlXVC6EET8yOFZJrw1rWYCGYxK3wHwYdz20SaDz7PWHESKhsqu9sP6W3Og&_nc_zt=23&_nc_ht=instagram.fmxp10-1.fna&_nc_gid=7r2uwTZud3JX_0pUhARZcw&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQWmiL9Iw4Pfjtd13IcXgPGqDgz8znp2ovUFXUkaxyFsfw&oe=6B131CDF",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-06T08:24:27.000Z",
@@ -22,10 +97,10 @@
       "coauthors": [],
       "metrics": {
         "likes": null,
-        "comments": 9
+        "comments": 11
       },
       "frozen": false,
-      "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
+      "metrics_updated_at": "2026-11-30T17:41:37.515923+09:00",
       "analysis": {
         "one_liner": "63빌딩 일출 전경을 내세운 캐러셀로 앰버서더 바레 클래스 응모를 유도하는 오프라인 이벤트형 기획",
         "hook_type": "비주얼형-압도적 풍경",
@@ -39,7 +114,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/De9GTXhCSYD/",
-      "thumbnail": "https://scontent-mel1-1.cdninstagram.com/v/t51.82787-15/868545837_18602513362066902_1405532431441255503_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNjM4MzAyMDA2NzUyNTg3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzI3Ny5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=IJGjsTqT_lUQ7kNvwHEpHLr&_nc_oc=AdpdHDRzeyRfadZ4vnjJiVcYcPR4Z2JoKjuAPqUjHTjaLYOFc6-8TiNzqEo45PSBa0o&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-mel1-1.cdninstagram.com&_nc_gid=DkwctyKoWgMsQuYgGbLoLw&_nc_ss=7a20f&oh=00_AQTUWekqxJWwXeKLrGgvLbgobJ5_EFM4mtFipxkc_1DkkA&oe=6AF9BAF8",
+      "thumbnail": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/868545837_18602513362066902_1405532431441255503_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNjM4MzAyMDA2NzUyNTg3OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMzI3Ny5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=3QWiMnxCTPUQ7kNvwFrumbW&_nc_oc=Adqjf3tfdhhOwrg71KpIyBqzmjOIOx35hN-EOBTaWnp8KXRLw_AdlLvJI7avtYrgqZ8u4dJZ6SkyC3zLf60aqgyY&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&_nc_gid=-Px-Q909UpSRD-baruQMqQ&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUlBbqFy6Ds_9gSXEisRuuMGIVJ3V6lHa1gJNVg2yg_cA&oe=6B12FFB8",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-10-26T10:45:43.000Z",
@@ -49,7 +124,7 @@
         "likes": 249,
         "comments": 6
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "성수 팝업 앰버서더 클래스 6종을 캐러셀로 기록한 현장형 콘텐츠, 강사 태그로 확산 노림",
@@ -64,8 +139,8 @@
       "media_type": "VIDEO",
       "product": "REELS",
       "permalink": "https://www.instagram.com/p/De9F8Kela-2/",
-      "thumbnail": "https://scontent-dus1-1.cdninstagram.com/v/t51.82787-15/869477577_18602519908066902_3616381625888246238_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&ig_cache_key=NDAxNjM5MjU2NzMzNjA1NDcxMDE4NjAyNTE5OTA1MDY2OTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE2Mzguc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=1lOlhbK56k4Q7kNvwGLQ_Am&_nc_oc=Adpp9CcVG6CzFXw5uXMYpq1PlETAF-4UgLkDjdjPbLzSF29Oo5KpH21VXntCtRdRlAEzupaiFwKgA2RNwXVBzN12&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_gid=viDFF7tDYGho9WI6zQdqOA&_nc_ss=7a20f&oh=00_AQQ9nZ2hmW4UOGSiLT5s38bfyG2wb5KrtOHcst1aJHr-Sg&oe=6AF98CB1",
-      "video_url": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIzqZZoxuRSAD540fPVl-it2rg5-0Q7Vwr2kF5zXLS-WmOCt0GyrTzBd0doiyGC_bw-BikiqoT95fYBC6aLj9d__lpmA4LNbllDpA.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=SAKqlxABoO0Q7kNvwGUTu2y&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MDI1MTk2MTEwNjY5MDIsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=66559a4f295d7b87&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9COTU3NEU3MTJFNDU0ODJBQkI3MjcyNEFGNUQ1QTYwRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ExM0M5RTkwNTU5RDRGN0Q5MURENDU5MjE3MTcyMDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACasqMLVk7mLQhUCKAJDMywXQD_SsCDEm6YYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=viDFF7tDYGho9WI6zQdqOA&_nc_ss=70980&_nc_zt=28&oh=00_AQRDsQttSzudVavLiSrtV0se2yo8aah11_UvLaeleaz2cQ&oe=6AF5A389",
+      "thumbnail": "https://scontent-fra3-1.cdninstagram.com/v/t51.82787-15/869477577_18602519908066902_3616381625888246238_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNjM5MjU2NzMzNjA1NDcxMDE4NjAyNTE5OTA1MDY2OTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE2Mzguc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=EeUkRPJ9d94Q7kNvwEU_wzt&_nc_oc=AdqMaHwqWi1E5zZNAtsPe4gCKsWEZdvbYBSwK7-EQlwhu4zESzGRJlOssRMU1PhrgFGGZ2FIezYhQ-DklRCoDY3z&_nc_zt=23&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_gid=7pdcM1YAar7eSZ7dYY8vGA&_nc_ss=70b8c&_nc_ct=RQosPBUIFQQlBAAAAA&oh=00_AQWis76CfRi6T8LQrN5I6WQaoZnFdG3zi3focQKoGO4lEA&oe=6B1309B1",
+      "video_url": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOIzqZZoxuRSAD540fPVl-it2rg5-0Q7Vwr2kF5zXLS-WmOCt0GyrTzBd0doiyGC_bw-BikiqoT95fYBC6aLj9d__lpmA4LNbllDpA.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=GKVLsvZg018Q7kNvwGzKrBW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MDI1MTk2MTEwNjY5MDIsImFzc2V0X2FnZV9kYXlzIjozNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=182dbcf6968a4e66&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9COTU3NEU3MTJFNDU0ODJBQkI3MjcyNEFGNUQ1QTYwRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ExM0M5RTkwNTU5RDRGN0Q5MURENDU5MjE3MTcyMDgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACasqMLVk7mLQhUCKAJDMywXQD_SsCDEm6YYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=7pdcM1YAar7eSZ7dYY8vGA&_nc_ss=70b8c&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U456z9OsJkTTarI8cLbMt6N6TrMR0PNe2CuCkgBZfHFpO4St4RoXPQ4201AycPRCyy10_X2i8XcSvsWFtx2Fwjms4FmtVx7HPKMh--d46EPVjmn9TH99ds_wzOU&oh=00_AQWoM1mpvNXeJU4i2qMEoPAZzXnacbhrpAlnSo-0wSRTfA&oe=6B0F2089",
       "duration": 31.82349,
       "posted_at": "2026-10-26T10:42:35.000Z",
       "owner": "andar_kr",
@@ -75,7 +150,7 @@
         "likes": 110,
         "comments": 2
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "앰버서더와 성수 러닝 클래스 현장을 담은 이벤트 리캡 릴스로 브랜드 커뮤니티 경험을 보여줌",
@@ -90,8 +165,8 @@
       "media_type": "VIDEO",
       "product": "REELS",
       "permalink": "https://www.instagram.com/p/De9F1IXERml/",
-      "thumbnail": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/868294062_18602519404066902_835867320169816733_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&ig_cache_key=NDAxNjM5MjA4NDAyNjEwNDIyOTE4NjAyNTE5NDAxMDY2OTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE2Mzkuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzMifQ%3D%3D&_nc_ohc=s7wBaL1qW7UQ7kNvwGC-agq&_nc_oc=AdpnBXBzjz7_FcQgyqi6esv0UPyWfn8QqrCwobGZYmh9-U2FQuBkIdfipPmSGDZIBdg&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=PJ2HgRG9A8FabqlmWZmkMw&_nc_ss=7a20f&oh=00_AQQyY8uFYL5OxQEP6JoKXvVqmN2vFT1yk4OLjEq8KuXbEw&oe=6AF9BFB0",
-      "video_url": "https://scontent-atl3-1.cdninstagram.com/o1/v/t2/f2/m86/AQOY93pkZMtYGL6arSkpojShPCD3FstqeZ59-Ct2ie107TtihMsAeZJY_o4Jt6-GcED3EvEOnX4fuRIP9tuY_-Ox5XOffz-SAa9GSGI.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_ohc=7KcVS0JeaXYQ7kNvwEBBdbY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MDI1MTkxNjEwNjY5MDIsImFzc2V0X2FnZV9kYXlzIjoxNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e620081fbe0a5b85&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81M0VBQ0VCN0QwNUE0NTA0OUMwNTIxMkU5MUIwQUExOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA2NzJCRjFDMDdDQjQyNjA4MzZDOUIzNzYwNjdCNUEzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACas1q6okLmLQhUCKAJDMywXQD11P3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=PJ2HgRG9A8FabqlmWZmkMw&_nc_ss=70980&_nc_zt=28&oh=00_AQQ8iMBxmgWFWVMb2RNCvRbqgr8Dh07G4PrmbPG95eDfRg&oe=6AF5CD10",
+      "thumbnail": "https://scontent-ber1-1.cdninstagram.com/v/t51.82787-15/868294062_18602519404066902_835867320169816733_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNjM5MjA4NDAyNjEwNDIyOTE4NjAyNTE5NDAxMDY2OTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjE2Mzkuc2RyLnZpZGVvX2RlZmF1bHRfY292ZXJfZnJhbWUuQzIifQ%3D%3D&_nc_ohc=M8bWh4VY9zUQ7kNvwGvJJO4&_nc_oc=Adro0yvd-fzLDQXavYJuJpph2Z1HFwC8bW4AX4me_Rd3PQOY0gE3N7FfrKBvMzkpFzI&_nc_zt=23&_nc_ht=scontent-ber1-1.cdninstagram.com&_nc_gid=_f9sARPDx7CisEsXfiYCXQ&_nc_ss=70b8c&_nc_ct=RQgsPBUIFQQlBAAAAA&oh=00_AQVNJaoRVG3tkD1zTnWPxfHK9PU4yYRx7kjBNqXME9hgnA&oe=6B130470",
+      "video_url": "https://scontent-ber1-1.cdninstagram.com/o1/v/t2/f2/m86/AQOY93pkZMtYGL6arSkpojShPCD3FstqeZ59-Ct2ie107TtihMsAeZJY_o4Jt6-GcED3EvEOnX4fuRIP9tuY_-Ox5XOffz-SAa9GSGI.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-ber1-1.cdninstagram.com&_nc_ohc=LnHC09p2_IYQ7kNvwHSSOVR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MDI1MTkxNjEwNjY5MDIsImFzc2V0X2FnZV9kYXlzIjozNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=850ce6745ae78e92&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81M0VBQ0VCN0QwNUE0NTA0OUMwNTIxMkU5MUIwQUExOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA2NzJCRjFDMDdDQjQyNjA4MzZDOUIzNzYwNjdCNUEzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas1q6okLmLQhUCKAJDMiwXQD11P3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_f9sARPDx7CisEsXfiYCXQ&_nc_ss=70b8c&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxsJAldV5h5CNoEOaxl8hx4ru5g2im6MvebibJIV4SF2HbNKWrOEDx3Cx2Ieyg1USljaIPXnLI9Ne5hQDUAyd6vxAcHIPb_t4qd4Sd_gGxXYuTx7JrC44pV1Hrc&oh=00_AQVDpcqFR3W811uG4n_ugQPMyKU83_pBxvjM8i5QLgqYbA&oe=6B0F11D0",
       "duration": 29.458334,
       "posted_at": "2026-10-26T10:41:32.000Z",
       "owner": "andar_kr",
@@ -101,7 +176,7 @@
         "likes": 118,
         "comments": 1
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "앰버서더 6종 클래스 현장을 감각적 영상으로 엮어 성수 팝업 체험을 보여주는 이벤트 리캡 릴스",
@@ -116,8 +191,8 @@
       "media_type": "VIDEO",
       "product": "REELS",
       "permalink": "https://www.instagram.com/p/De33SkKJ_MO/",
-      "thumbnail": "https://instagram.ftrc1-1.fna.fbcdn.net/v/t51.82787-15/864596928_1675076941075664_8484312564903017399_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDkyMDc2MTE1Nzg3NDQ0NjE2NzUwNzY5MzQ0MDg5OTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjg1MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=ANEGDXo5HdIQ7kNvwFFdY1G&_nc_oc=AdrCeRXcG6beRy7EB2_alAefq7F0YiNh6irFrtucjRyYDFy5RvfTheiewVvnnYpx7ns&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.ftrc1-1.fna&_nc_gid=zOutraYc1Rsagi2TKz8s9w&_nc_ss=7a20f&oh=00_AQTYVLhgm0HrcUUbqTQUx1qjrpSLxNQ-WzkteQAJM4gevw&oe=6AF9B11E",
-      "video_url": "https://instagram.ftrc1-1.fna.fbcdn.net/o1/v/t16/f2/m84/AQNfRoiFjQsvugEfr3dOLYxw7WZFSLb9eFStXEYyUqPFk9waVeuKYdJOvcUnHuhfg64th2is0ix8Kc5ewZdamqUjwWsq0v2en9fjlYw.mp4?_nc_cat=101&_nc_oc=AdpA4h_CWezF4CtVQ9Fa2COOOqCHx4sUeiCSMqQJvALlilIZMKGuxTH7-JPpYG58jp4&_nc_sid=5e9851&_nc_ht=instagram.ftrc1-1.fna.fbcdn.net&_nc_ohc=9_yd6ZHNucwQ7kNvwFiTKew&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY3NTA3NjMxMTA3NTcyNywiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b72c22430a157ee2&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81QUY1MzE3REU4Njc0MTYxQTBGNTRDMjk4OEFDQTc1MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI3NEM0NDQ4MEQzMTQyMTE4QjIwMUVEMzYwRDRDMUIxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACaervKHo975BRUCKAJDMywXQC1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=zOutraYc1Rsagi2TKz8s9w&_nc_ss=70980&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQQvlIYe38-ntkW55iVGTdK10YWF_cHMxLq_MxMU4JceMg&oe=6AF5BC3B",
+      "thumbnail": "https://instagram.flba3-2.fna.fbcdn.net/v/t51.82787-15/864596928_1675076941075664_8484312564903017399_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDkyMDc2MTE1Nzg3NDQ0NjE2NzUwNzY5MzQ0MDg5OTg%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjg1MC5zZHIudmlkZW9fdXNlcl91cGxvYWRlZF90aHVtYm5haWwuQzMifQ%3D%3D&_nc_ohc=PbJiZaN3NOgQ7kNvwGR2HcR&_nc_oc=Adrbecl3c6OrMxgZiGD2cAWLeeFSB9FnV9pqsQWLmiXJ5rrPOPjglK_fFDdtRj06aoI&_nc_zt=23&_nc_ht=instagram.flba3-2.fna&_nc_gid=S50A4MQLyYeQKvQzlUGQbg&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQWYEsSioSCvhVMEFbjKyQ3ZXRngryyOdWE_epc7d7V8lA&oe=6B132E1E",
+      "video_url": "https://instagram.flba3-1.fna.fbcdn.net/o1/v/t16/f2/m84/AQNfRoiFjQsvugEfr3dOLYxw7WZFSLb9eFStXEYyUqPFk9waVeuKYdJOvcUnHuhfg64th2is0ix8Kc5ewZdamqUjwWsq0v2en9fjlYw.mp4?_nc_cat=101&_nc_oc=AdozeGzF93sNBkQjQSA5r45o3Ve3M-dKEDY1W685wiLcW2J7qoMIm7Yk_BG7EM_pFO0&_nc_sid=5e9851&_nc_ht=instagram.flba3-1.fna.fbcdn.net&_nc_ohc=-aXuN_w3yLkQ7kNvwE3uXZY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY3NTA3NjMxMTA3NTcyNywiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ef52006bc667e8eb&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81QUY1MzE3REU4Njc0MTYxQTBGNTRDMjk4OEFDQTc1MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI3NEM0NDQ4MEQzMTQyMTE4QjIwMUVEMzYwRDRDMUIxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaervKHo975BRUCKAJDMywXQC1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=S50A4MQLyYeQKvQzlUGQbg&_nc_ss=70b8c&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7ykux-Orrqsjsj9bQTGeHG0lVycQQpd3YPX_SjQQN2YInKkJwI-DRM8OxSpGPDqZGdvkU3o2iYA6P1rPma84rzga0dNCX3X2I2XB9CM3BtVlrG0wHaGDuDEBiM&oh=00_AQX5r1oDH0Thjhy_ejOoGtPi377muHAb1dhdFlq6OOPRmA&oe=6B0F393B",
       "duration": 14.67356,
       "posted_at": "2026-10-24T09:58:51.000Z",
       "owner": "andar_kr",
@@ -127,7 +202,7 @@
         "likes": 131,
         "comments": 1
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "성수 팝업 현장의 에너지를 실시간 스케치 릴스로 보여주며 방문 욕구와 브랜드 라이프스타일을 확장",
@@ -142,8 +217,8 @@
       "media_type": "VIDEO",
       "product": "REELS",
       "permalink": "https://www.instagram.com/p/De32eYIp3D4/",
-      "thumbnail": "https://instagram.flil1-1.fna.fbcdn.net/v/t51.82787-15/863356768_18601805746066902_1526794380054445279_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDkxNzE3NDgzNDk4MzE2MDE4NjAxODA1NzQzMDY2OTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMTYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=Dc7JziMb7NsQ7kNvwFvHTXo&_nc_oc=AdrlWVw9lORQIC4cfCj9F_RkiPVwU0IvlT-RPVbhifgKlX12woDpaWQmBegR7qM7Xak&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.flil1-1.fna&_nc_gid=MiBBWVPSLHCVPnyMG3JSeQ&_nc_ss=7a20f&oh=00_AQQFosU39LMlpy6WmqhTBzhHMmR4GlWIbRYJ57-JbyGtKQ&oe=6AF9AD2F",
-      "video_url": "https://instagram.flil1-1.fna.fbcdn.net/o1/v/t16/f2/m84/AQM761ba3bwjFUI8bE6ztkzgKHLoeWJJyikd8mfyyYlV5KJt9InF1u9QFn82IainhRLBfc5hFxquejNMYJkhKLQlvrBuTJM5XcKA_hU.mp4?_nc_cat=102&_nc_oc=Adrrx-XHq3cBZfrJhjQvyk0AaCOGtk2nGJf4HvGlFyczcMfUuq3eRl1oooxMvDSr-0Q&_nc_sid=5e9851&_nc_ht=instagram.flil1-1.fna.fbcdn.net&_nc_ohc=oRypuZLDYfAQ7kNvwGqREyQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQ1NDc0Njk3ODA2NjkyMiwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7536733595017a3a&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC83NzdDQzI4NzMwNTg0OEI4OTRGN0FDQjM3Q0M5QjYyN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUyRjU5Q0I3N0M1RDQ5RThCQzRENTcwMzJCNjVFQzJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwKIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRUAACbUh9Xm3oSjDBUCKAJDMywXQDKzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=MiBBWVPSLHCVPnyMG3JSeQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ss=70980&oh=00_AQS3VmdQtc8vburxjnZgifccV80re_NCf7RB_jlY22rTdQ&oe=6AF5B65E",
+      "thumbnail": "https://instagram.fngo4-2.fna.fbcdn.net/v/t51.82787-15/863356768_18601805746066902_1526794380054445279_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDkxNzE3NDgzNDk4MzE2MDE4NjAxODA1NzQzMDY2OTAy.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNMSVBTLnhwaWRzLjEyMTYuc2RyLnZpZGVvX3VzZXJfdXBsb2FkZWRfdGh1bWJuYWlsLkMzIn0%3D&_nc_ohc=sx6rikYJTbkQ7kNvwHA-GMx&_nc_oc=AdoABGXVJ4uTaC69nss1C9UJKBgr4z9naUxfBbEJzd4zNwYk9jfQ0_eXXVPTa16vTl4&_nc_zt=23&_nc_ht=instagram.fngo4-2.fna&_nc_gid=i-mj537Fzwm0_JcwffQKog&_nc_ss=70b8c&_nc_ct=RQosPBUIFQwlBAAAAA&oh=00_AQXDxbKBFRb00Iz0BRAqQnEg8XqJbw1H0SSUuoWQyYFC-w&oe=6B132A2F",
+      "video_url": "https://instagram.fngo4-2.fna.fbcdn.net/o1/v/t16/f2/m84/AQM761ba3bwjFUI8bE6ztkzgKHLoeWJJyikd8mfyyYlV5KJt9InF1u9QFn82IainhRLBfc5hFxquejNMYJkhKLQlvrBuTJM5XcKA_hU.mp4?_nc_cat=102&_nc_oc=Adp_08Qj4OBJJ3h-o0bvW4Qp8GNZuMbN3LzeMa6v9l4o2bKvhBSu7q24uuDcBJVjoKc&_nc_sid=5e9851&_nc_ht=instagram.fngo4-2.fna.fbcdn.net&_nc_ohc=nyCWbvZG7kkQ7kNvwEBR7G5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQ1NDc0Njk3ODA2NjkyMiwiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c2df1a370ae4d002&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC83NzdDQzI4NzMwNTg0OEI4OTRGN0FDQjM3Q0M5QjYyN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUyRjU5Q0I3N0M1RDQ5RThCQzRENTcwMzJCNjVFQzJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUh9Xm3oSjDBUCKAJDMywXQDKzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=i-mj537Fzwm0_JcwffQKog&_nc_ss=70b8c&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQUOpm7QC-6uvzHkyw5BWg3M1X1tBpu-AI7FmZnftQGDkg&oe=6B0F335E",
       "duration": 18.700001,
       "posted_at": "2026-10-24T09:51:42.000Z",
       "owner": "andar_kr",
@@ -153,7 +228,7 @@
         "likes": 236,
         "comments": 8
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "전지현 앰버서더의 블랙·레드 대비 화보형 릴스로 에어쿨링 캡슐 신상과 성수 팝업을 동시 고지",
@@ -168,7 +243,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/De3xH4fFjgC/",
-      "thumbnail": "https://instagram.fmad22-1.fna.fbcdn.net/v/t39.30808-6/858357157_1440298021591078_7368867692592657247_n.jpg?stp=c0.0.1638.2047a_dst-jpg_e35_s1638x2047_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDg5MzYyMjAzODUxNzk1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTYzOC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=ffaEp88pa3YQ7kNvwGX_rWv&_nc_oc=AdqzG1rexX077ueP4GRVNL6x0Jqo8XvR1HgpulMxbvVYe4Oz6gvm8XT3T1PP-_F4e2E&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fmad22-1.fna&_nc_gid=GCmN3Q57B47z9PSXeNvrVQ&_nc_ss=7a20f&oh=00_AQRUlz8mvDVy3ZQ2hTFuKR42Yibk8KfVFhwxwYXQ-zTQIQ&oe=6AF99E52",
+      "thumbnail": "https://scontent-mrs2-3.cdninstagram.com/v/t39.30808-6/858357157_1440298021591078_7368867692592657247_n.jpg?stp=c0.0.1638.2047a_dst-jpg_e35_s1638x2047_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAxNDg5MzYyMjAzODUxNzk1NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuMTYzOC5zZHIucmVndWxhcl9waG90by5DMyJ9&_nc_ohc=3HILefPrm1QQ7kNvwE3TtkV&_nc_oc=AdoBI8xyZrBKh49g8WqoA8iDSOVoxetfF9uBymxFkws7r24UO_PSsHc-HBVK7D6Rz7h_RQMPTdS76cPIOBzGgGul&_nc_zt=23&_nc_ht=scontent-mrs2-3.cdninstagram.com&_nc_gid=YjTkjI0A6hbLkVaH09_5-g&_nc_ss=70b8c&_nc_ct=RQosPBUIFQIlBAAAAA&oh=00_AQUjpp9ai2b7siT2CvyWhRQivmiThADaX7A5XflbpGmXmQ&oe=6B131B52",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-10-24T09:04:00.000Z",
@@ -178,7 +253,7 @@
         "likes": 565,
         "comments": 18
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "전지현 앰버서더의 블랙·레드 대비 화보 캐러셀로 시선을 잡고 성수 팝업 방문을 유도한 컬렉션 런칭형 콘텐츠",
@@ -203,7 +278,7 @@
         "likes": 234,
         "comments": 1
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "성수 팝업 첫날 현장을 캐러셀로 실시간 공유해 오프라인 행사 방문을 유도하는 이벤트형 콘텐츠",
@@ -231,7 +306,7 @@
         "likes": 6034,
         "comments": 11
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "댄서 노제의 역동적 퍼포먼스로 기능성 소재를 감각적 영상미로 풀어내 팝업 방문까지 연결한 릴스",
@@ -256,7 +331,7 @@
         "likes": 125,
         "comments": 0
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-11T11:08:20.931415+09:00",
       "analysis": {
         "one_liner": "번트 오렌지로 채운 성수 팝업 공간을 캐러셀로 보여주며 브랜드 무드 전환과 방문을 유도하는 기획",
@@ -281,7 +356,7 @@
         "likes": 85,
         "comments": 0
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-06T11:45:35.034397+09:00",
       "analysis": {
         "one_liner": "브랜드 첫 팝업과 팝업 한정 캡슐 컬렉션을 '처음·한정'으로 공지하는 이미지, 날짜·장소 명시로 방문 유도",
@@ -306,7 +381,7 @@
         "likes": 273,
         "comments": 3
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-06T11:45:35.034397+09:00",
       "analysis": {
         "one_liner": "성수 팝업 앰버서더 클래스 초대 캐러셀, 멤버십 한정·기프트로 신청을 유도하나 댓글 참여는 낮음",
@@ -331,7 +406,7 @@
         "likes": 79,
         "comments": 1
       },
-      "frozen": false,
+      "frozen": true,
       "metrics_updated_at": "2026-11-06T11:45:35.034397+09:00",
       "analysis": {
         "one_liner": "브랜드 첫 팝업 오픈을 이미지 공지로 알리며 8년 혁신·한정 컬렉션으로 방문을 유도했으나 참여 훅이 약함",
@@ -3581,63 +3656,6 @@
       "frozen": true,
       "metrics_updated_at": "2026-07-17T02:49:52.704579+09:00",
       "thumb_local": "thumbs/andar_kr/DFW7aT9okij.webp"
-    },
-    {
-      "post_id": "DFNKQj2pdV1",
-      "caption": "안다르 × 커넥트현대 부산 GRAND OPENING\n \n사람 · 장소 · 문화를 연결하는 플레이그라운드,\n<커넥트현대 부산>에서 안다르를 만나보세요.\n \n안다르 AI랩에서 개발한 시그니처 제품부터 우먼즈, 맨즈, 키즈, 액세서리, 운동 용품까지\n \n전 상품 라인을 직접 만져보고 입어보고, 오픈 기념 특별 프로모션 혜택도 누려보세요.\n\n<OPENING EVENT>\n- 기간 : 1/24(금)~2/2(일) (소진시 마감)\n- 10만원 이상 구매 시 MIXSOON 콩 트래블 키트 80개 증정\n- 20만원 이상 구매 시 리유저블쇼퍼백(M) ",
-      "media_type": "VIDEO",
-      "product": "REELS",
-      "permalink": "https://www.instagram.com/p/DFNKQj2pdV1/",
-      "thumbnail": "https://scontent-ber1-1.cdninstagram.com/v/t51.71878-15/475098123_8883486181749189_2881292478060707481_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-ber1-1.cdninstagram.com&_nc_cat=109&_nc_oc=Q6cZ2gEnDbWtKFVxa8h5re963Db4W7ovZDxAaRuKigiaq-xVXnMfHuuDlJaZgtin4oaYWf0&_nc_ohc=VoaS77owqHgQ7kNvwGmyYAG&_nc_gid=gwGWIbZhphT7D-BYMGs5aw&edm=ADp7STQBAAAA&ccb=7-5&oh=00_AQFJ-2HQCzuKXC10AIiVETdA0qDavuBM3_DOtV7VwENwFg&oe=6A794130&_nc_sid=c6f216",
-      "video_url": "https://scontent-ber1-1.cdninstagram.com/o1/v/t2/f2/m367/AQMkmf8fiwvJqdJCmicW2zB6D4wTJWhC3PUji3iM6Ry1deZowvIggPiwr3BnbQb67mjkTib-OBSOw_ru6JgAXfpOfB6ZmKMq-P32bx4.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-ber1-1.cdninstagram.com&_nc_ohc=irowiyIjMgkQ7kNvwE9y09h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTQwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTU4MzA2MDMwNTI1MDMxLCJhc3NldF9hZ2VfZGF5cyI6NTU4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=50fd7522b5d69173&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83RDQ3RDBFQzUxQ0ZCQzk0ODgwQkM2NTIzMEU5ODdCRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjkyMzM5MTU4MjkxNjI1XzYyMDQyNTgxMjYzNTMxODM0NzQubXA0FQICyAESACgAGAAbAogHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExFQAAJs7pgIrY8f0BFQIoAkMzLBdAOwhysCDEnBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=gwGWIbZhphT7D-BYMGs5aw&_nc_ss=7a22e&_nc_zt=28&oh=00_AQHFMpTDyyBuVwVUBmwpiOFh2IWmQLlD_5HNi0lfQ5fmiA&oe=6A795E54",
-      "duration": 27.033,
-      "posted_at": "2025-01-24T10:55:42.000Z",
-      "metrics": {
-        "views": 14160,
-        "likes": null,
-        "comments": 0
-      },
-      "frozen": true,
-      "metrics_updated_at": "2026-07-17T02:49:52.704579+09:00",
-      "thumb_local": "thumbs/andar_kr/DFNKQj2pdV1.webp"
-    },
-    {
-      "post_id": "DEg0j7lp9C2",
-      "caption": "안다르 애슬릿 리더를 모집합니다 📣\n건강한 에너지와 라이프스타일로 주변에\n영감을 나누는 분이 떠오른다면, @태그해주세요!\n \n댓글을 남겨주신 분들과 태그된 애슬릿 리더 각각 3분씩 추첨하여 안다르 공식 홈페이지 적립금 5만원 쿠폰을 선물로 드려요.\n \n📍 추천 대상\n· 운동 강사 OR 선수 (필라테스·요가·헬스 등)\n· 러닝크루 운영진\n· 스포츠 관련 비즈니스 운영자\n \n📍 참여 방법\n1. 안다르 공식 계정 팔로우 (@andar_kr)\n2. 안다르 애슬릿 리더의 자격을 갖춘 친구 댓글 @태그\n3. 추천 이유도 함께 작성하면 당첨 확",
-      "media_type": "VIDEO",
-      "product": "REELS",
-      "permalink": "https://www.instagram.com/p/DEg0j7lp9C2/",
-      "thumbnail": "https://scontent-qro3-1.cdninstagram.com/v/t51.71878-15/472548778_1361990651631404_1957688179315749299_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=scontent-qro3-1.cdninstagram.com&_nc_cat=108&_nc_oc=Q6cZ2gFplRK4DEr0DGw3vNA7MC5sEG0hpTBgz6dQdI2xVnrfBVAQSyBCSIo5VkJEwREdPU8&_nc_ohc=XWI5_t0IUCQQ7kNvwE3dUrd&_nc_gid=QMF0VtG-wtPnV33mnlV0NQ&edm=ADp7STQBAAAA&ccb=7-5&oh=00_AQGQnKtqBy8uDy4ZZfOwJmRjlpH00lyBNFAjE6ZklcmNgA&oe=6A792DB8&_nc_sid=c6f216",
-      "video_url": "https://scontent-qro3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPCUSxISHHPUynZj1GMzPOArukoGefnOmw0s-TGUxhTLw6RXkmqCiikH3FlNUCwPnD_q4-sx0lX5G7VZ5YZbf4UPoA0YAH3ZIFHfZw.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-qro3-1.cdninstagram.com&_nc_ohc=X-GpSU2NFjwQ7kNvwHubGkp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NjI2NjQzOTA5ODk0MTIyLCJhc3NldF9hZ2VfZGF5cyI6NTc1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8428858181d08179&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8zMTRBNTRCODM1QzFGODAyNTA0OTkxMDY5MjdBNDRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzg5ODk1MTExODQ1OTk4XzQ0Nzk1NTkyMDM4MjMyMjUwMzUubXA0FQICyAESACgAGAAbAogHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExFQAAJtT_svq8-5wCFQIoAkMzLBdALWZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=QMF0VtG-wtPnV33mnlV0NQ&_nc_ss=7a22e&_nc_zt=28&oh=00_AQET5oWKIdxgGdxQgxttzGqNeGeMB84RJJ6gqlgTNc1XmA&oe=6A793DB5",
-      "duration": 14.7,
-      "posted_at": "2025-01-07T06:15:55.000Z",
-      "metrics": {
-        "views": 10929,
-        "likes": null,
-        "comments": 26
-      },
-      "frozen": true,
-      "metrics_updated_at": "2026-07-17T02:49:52.704579+09:00",
-      "thumb_local": "thumbs/andar_kr/DEg0j7lp9C2.webp"
-    },
-    {
-      "post_id": "DEUl9SyJnPA",
-      "caption": "칼바람 부는 한겨울에도 포근한 이유,\n안다르 AI랩의 혁신적인 ‘마이크로 기모터치 테크놀로지’를 소개합니다.\n\n일반적인 기모 가공과 달리 원단을 5~7회 가량 섬세하게 긁는 공정을 거쳐, 촘촘하면서도 가볍고 포근한 안다르만의 기모 테크놀로지를 완성합니다. 정교한 가공으로 눈에 보이지 않는 공기층이 형성되어 답답함 없이 부드럽게 감싸주죠. \n\n이번 겨울, 최상의 퀄리티로 완성한 안다르의 기모 시리즈를 경험해보세요.\n\nStretch your life,\nandar",
-      "media_type": "VIDEO",
-      "product": "REELS",
-      "permalink": "https://www.instagram.com/p/DEUl9SyJnPA/",
-      "thumbnail": "https://instagram.fyyz1-2.fna.fbcdn.net/v/t51.2885-15/472065622_18459837316066902_7262591660872805234_n.jpg?stp=dst-jpg_e15_tt6&_nc_ht=instagram.fyyz1-2.fna.fbcdn.net&_nc_cat=106&_nc_oc=Q6cZ2gFWEIJU3sDsvdae4YTYjvKC7b9Gq4qIQLzhJQ3cLc7ZF7lH3n7OwryD7cr2F4dP7ew&_nc_ohc=hHv4Y4dJrjkQ7kNvwH6BfgC&_nc_gid=rZA-UX3VZyIzcO22J_Dvhg&edm=ADp7STQBAAAA&ccb=7-5&oh=00_AQEHynmHAcF99DkjTBbxGQDGiIbHN7lkER68q5YadKvVFA&oe=6A795451&_nc_sid=c6f216",
-      "video_url": "https://instagram.fyyz1-2.fna.fbcdn.net/o1/v/t2/f2/m367/AQPDP6ThczcGxkTyxb2nJAxqbLhYd5ykyD0ksf4wRRUP09zt7r2AYcpMArxWoVOnD6yO4x0gw9uDWeKinlp-w-eTPnjY5u3DFst3g8I.mp4?_nc_cat=106&_nc_oc=AdoNRqwvDAOxK1wkJAqDhKCncv8w8vYBTaxWor9M-vh1bBNp6wkWzW6sfmXXHxUIJiE&_nc_sid=9ca052&_nc_ht=instagram.fyyz1-2.fna.fbcdn.net&_nc_ohc=AU-kP_DchCwQ7kNvwGD-kd-&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmMyLUMzLmRhc2hfcjJldmV2cDktcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6OTM2NjE5NzQzMzkyNDU5LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo4OTIzMzE0NDE3Nzg4OTA5LCJhc3NldF9hZ2VfZGF5cyI6NTgwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsIndhdGNoX3RpbWVfcyI6NTAsImJpdHJhdGUiOjEzNDY2NTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=rZA-UX3VZyIzcO22J_Dvhg&_nc_ss=7a22e&_nc_map=urlgen_bucketless&_nc_zt=28&oh=00_AQEIFzXRpyqoUpPdJXo5Il3X3Eop6KTLjmAyz_rpaYNaXA&oe=6A792CAF",
-      "duration": 15,
-      "posted_at": "2025-01-02T11:39:36.000Z",
-      "metrics": {
-        "views": 10683,
-        "likes": null,
-        "comments": 0
-      },
-      "frozen": true,
-      "metrics_updated_at": "2026-07-17T02:49:52.704579+09:00",
-      "thumb_local": "thumbs/andar_kr/DEUl9SyJnPA.webp"
     }
   ]
 }
