@@ -5,27 +5,77 @@
   "benchmark": "라세린",
   "category": "수영복",
   "brand": "움파",
-  "followers_count": 34405,
-  "fetched_at": "2026-12-06T12:24:25.941010+09:00",
+  "followers_count": 34397,
+  "fetched_at": "2026-12-07T12:45:11.422142+09:00",
   "posts": [
+    {
+      "post_id": "Dgmqa-2TgdA",
+      "caption": "A FEW MOMENTS LATER ... 🫧\nWhat surprises await us this time?\n\nSpongeBob l Oompaa \nCOMING SOON\n\noompaa.co.kr\n\n#스폰지밥 #스펀지밥 #SpongeBob #SpongeBobSquarePants",
+      "media_type": "IMAGE",
+      "product": "FEED",
+      "permalink": "https://www.instagram.com/p/Dgmqa-2TgdA/",
+      "thumbnail": "https://scontent-dus1-1.cdninstagram.com/v/t51.82787-15/942311102_18355004839283854_5950101803402266085_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjEwNzg4NzM4MTkwNzI2NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=9fLHjmq5hQgQ7kNvwHqVAJy&_nc_oc=AdoHrMt4o5VyQtE707bdvZFxGiV-eSm9yyX40thyltxVyF2x8LM0j-rPDTTb6a6EqVJg4XABd7NLLIrZ99NQ_gmc&_nc_zt=23&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_gid=-cES6mfiUuXfR3WdETNpow&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWCYwsRmMyP8ZFSYEhXOv1Gx_2-jcs1xhP0dqVjy7kT8Q&oe=6B1C1DDB",
+      "video_url": null,
+      "duration": null,
+      "posted_at": "2026-12-06T10:41:42.000Z",
+      "owner": "oompaa.world",
+      "coauthors": [],
+      "metrics": {
+        "likes": 48,
+        "comments": 4
+      },
+      "frozen": false,
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
+      "analysis": {
+        "one_liner": "스폰지밥 콜라보를 'A FEW MOMENTS LATER' 밈과 COMING SOON으로 감춰 공개 전 궁금증 유발하는 티저",
+        "hook_type": "호기심형-비밀",
+        "analyzed_at": "2026-12-07T12:45:11.422142+09:00"
+      },
+      "thumb_local": "thumbs/oompaa.world/Dgmqa-2TgdA.webp"
+    },
+    {
+      "post_id": "DgmYokskV3K",
+      "caption": "물속에서 마주하는 가장 가벼운 쉼 🫧\n\n몸에 부드럽게 닿는 유연한 한 겹과 편안한 실루엣, 시간이 흘러도 변함없는 클래식한 패턴에 나만의 취향을 더해보세요.\n oompaa.co.kr",
+      "media_type": "CAROUSEL_ALBUM",
+      "product": "FEED",
+      "permalink": "https://www.instagram.com/p/DgmYokskV3K/",
+      "thumbnail": "https://instagram.fbhd1-2.fna.fbcdn.net/v/t51.82787-15/942452360_18354994246283854_2677419287818346766_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NjAyOTQ2MjAyNTY2OTEwMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=jfQ3eX6hDL8Q7kNvwEg18tF&_nc_oc=AdqjAc_3gS49nLwqlytAqAnPZJgr-ZhajNFZPiq1PSMTbY5dQrIR0_cG97egkj46m4CBBcDhAqfwP4cZlIbXNsOd&_nc_zt=23&_nc_ht=instagram.fbhd1-2.fna&_nc_gid=mYmOuprCVWAT97urBDhzhg&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWK0eHkt8a-jZkDO2zXvGFjgpX0sJqLncLY9PlV2Liowg&oe=6B1C0AB3",
+      "video_url": null,
+      "duration": null,
+      "posted_at": "2026-12-06T08:05:42.000Z",
+      "owner": "oompaa.world",
+      "coauthors": [],
+      "metrics": {
+        "likes": null,
+        "comments": 0
+      },
+      "frozen": false,
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
+      "analysis": {
+        "one_liner": "'물속의 가벼운 쉼' 감성 캐러셀로 소재 촉감과 클래식 패턴을 강조한 무드형 제품 소개",
+        "hook_type": "비주얼형-ASMR·감각 자극",
+        "analyzed_at": "2026-12-07T12:45:11.422142+09:00"
+      },
+      "thumb_local": "thumbs/oompaa.world/DgmYokskV3K.webp"
+    },
     {
       "post_id": "DgkYFo6kWP2",
       "caption": "𝗖𝗼𝘇𝘆 𝗖𝗵𝗲𝗰𝗸 🧶\n\n포근한 니트웨어를 꺼내 입듯, 물속에서도 아늑한 기분을 느낄 수 있도록.\n\n정겨운 체크 패턴 위에 사랑스러운 컬러 조합을 더해 \n기분 좋은 온기를 불어넣었어요.\n\n몸에 부드럽게 스며드는 유연한 한 겹과 \n편안한 미들컷 실루엣으로 가장 나다운 쉼을 만나보세요.\n\noompaa.co.kr",
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgkYFo6kWP2/",
-      "thumbnail": "https://instagram.fsvq8-1.fna.fbcdn.net/v/t51.82787-15/942973019_18354908248283854_3419227523944251296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ2NDE0MjA0NzE5NjAwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=NptT4WbYD8YQ7kNvwH8hKeX&_nc_oc=AdpdAzbNp1Jk-EqDe2jpSPfhdXasSn5N1Uvev4FxTJ4FWTi1DAgqHBk8F-9nIuOKje8&_nc_zt=23&_nc_ht=instagram.fsvq8-1.fna&_nc_gid=Rryxk8LjXZgCczBGobZDpA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQU-KfqkEYr5Wct1nA5NBD0AtoT-Yp_Dp3h2-15-CelJGQ&oe=6B1A9377",
+      "thumbnail": "https://instagram.fmel8-1.fna.fbcdn.net/v/t51.82787-15/942973019_18354908248283854_3419227523944251296_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ2NDE0MjA0NzE5NjAwNw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=NptT4WbYD8YQ7kNvwFrxyGC&_nc_oc=AdoYFsvpS5V9lFAvmv9IR0_eTPDyVwF9Cu7aNmnZwVWT4NfhuRCQCRfIkzeF-5p5Ys8&_nc_zt=23&_nc_ht=instagram.fmel8-1.fna&_nc_gid=PfG2OqUCrYMBUAFNoSIp-A&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUGJVP_Ae43dJqqRHgqbwzkAMA4Djwni7lj5RgksHBcmA&oe=6B1C1D37",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-05T13:22:27.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 22,
+        "likes": 30,
         "comments": 1
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "겨울 니트 감성을 수영복에 입힌 체크 패턴 캐러셀, '포근함' 촉감 무드로 비시즌 공감 유도",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -39,18 +89,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgkX-DFkdg1/",
-      "thumbnail": "https://scontent-waw2-1.cdninstagram.com/v/t51.82787-15/940136166_18354907864283854_4192268794956266135_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ2MzU2ODM2NzA4MDE0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=mwbgm_HMcqQQ7kNvwFl2Da6&_nc_oc=AdoFHI0n7wHvPaGrM2QqHWG8Jb5CFvmrbKLDs1FOVFIWDXfZeLR5p7HeXyqpDUX9KUM&_nc_zt=23&_nc_ht=scontent-waw2-1.cdninstagram.com&_nc_gid=ukkC_kvrmDEiveG0WMKsBg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX9b-XbqTFh4zFZwDygmbLYescisoxWQocEcZsaEzdAbA&oe=6B1A96D3",
+      "thumbnail": "https://scontent-nrt6-1.cdninstagram.com/v/t51.82787-15/940136166_18354907864283854_4192268794956266135_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ2MzU2ODM2NzA4MDE0Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi5BUyJ9&_nc_ohc=gZOW_ySshw0Q7kNvwG7_jqu&_nc_oc=AdomKhHC7nKq63SelW7b2xbWS8QfHurgcbMUZJryFPw8lEODh0wkYjQoMOQVgEIcsMrvT9dWX-Q1orIZnq3F6Yfk&_nc_zt=23&_nc_ht=scontent-nrt6-1.cdninstagram.com&_nc_gid=1615xYZxfioM3BDf7MuXLA&_nc_ss=70789&_nc_ct=FQQ1CCw8FQgVAiUEAAAA&oh=00_AQX4WYMix20E3yR9WdUtTpxr_65HWFF_EEMS7WcXN_NbBQ&oe=6B1C2093",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-05T13:21:25.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 23,
+        "likes": 30,
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "클래식 패턴·컬러플레이 신상을 '가볍고 아늑한 쉼'의 감성 카피로 푼 캐러셀, 착용감 감각 묘사가 훅",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -64,18 +114,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgkXxAYEd50/",
-      "thumbnail": "https://instagram.ftrn5-1.fna.fbcdn.net/v/t51.82787-15/942112092_18354907549283854_1944773338742521018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ2Mjc0NzE4OTQxNTk5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=HY1pgLJGwYAQ7kNvwELRkuD&_nc_oc=AdrtMTbiMoeMtCazMwkYse1bzQeMoo-ccb4GMwB3nesDjLfrTxLMigyqo0hEZ75oPRk&_nc_zt=23&_nc_ht=instagram.ftrn5-1.fna&_nc_gid=kejnEmr2JRGJkPHB15L4SQ&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQU1wNB5w26OcBL4cRT_kP_pVN-Klir1UMx9dzlPJTsYzA&oe=6B1A9E9F",
+      "thumbnail": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/942112092_18354907549283854_1944773338742521018_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ2Mjc0NzE4OTQxNTk5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=HY1pgLJGwYAQ7kNvwEhBNu0&_nc_oc=Adob5ohrqWwgHfBTIYyZvP8lQu3Nema7oyO1xRjZcUaJz6XdNUrPKSnODK52snXxvLSDSqi7xNUGLurV-dBZs0Ba&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=u4zG7qGdwaqklWxmzrBwZw&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV0xWZFDe3ncG5TkMMg8r8CKByr7EHt9xjj2FKnboqlrA&oe=6B1BF01F",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-05T13:19:38.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 26,
+        "likes": 34,
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "겨울 니트의 포근함을 수영복에 입힌 시즌 역발상 캐러셀, 온기 감각 카피로 체크 신상 소개",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -89,18 +139,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgkV5IUEZ8G/",
-      "thumbnail": "https://instagram.fpll7-1.fna.fbcdn.net/v/t51.82787-15/944336563_18354905722283854_845356361206289580_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ1NDU0ODEzODg3MzA3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=lz2zd0bFDQIQ7kNvwEHuyAt&_nc_oc=AdoyufdPwDejYCqYTGkJfTNl76mcKuNsNLqHM4Tuvarelc9J5t4dUXWB_Nd5XQ-v3xk&_nc_zt=23&_nc_ht=instagram.fpll7-1.fna&_nc_gid=nkWdOyhb0K9-F7-iSATvyw&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUnRZDgpMgJKn4sNH3FWxUQLPPkDDG8cJDGRpMVedprDw&oe=6B1A98BE",
+      "thumbnail": "https://scontent-cdg4-2.cdninstagram.com/v/t51.82787-15/944336563_18354905722283854_845356361206289580_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ1NDU0ODEzODg3MzA3OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=lz2zd0bFDQIQ7kNvwFtBUKV&_nc_oc=AdolkHMjWYnBtiFiOXZSEgZqBwkr6ZqrRwBi6JD2LCNMDjNQhhW7KzaxCknkrDb5XJw&_nc_zt=23&_nc_ht=scontent-cdg4-2.cdninstagram.com&_nc_gid=cVEPdUBltPag-jhxFb1rhA&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV_GZD8Q6B4ZuRdQMY-Kwf4iGW6Z0u2VoVFNxa6jOMSxQ&oe=6B1BEA3E",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-05T13:03:16.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 26,
+        "likes": 36,
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "스트라이프 신상 캐러셀에 '산뜻한 리듬·자유' 감성 카피만 얹어 질문·CTA 부재로 댓글 0",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -114,18 +164,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgkVsKpEf8H/",
-      "thumbnail": "https://scontent-ams4-1.cdninstagram.com/v/t51.82787-15/942016043_18354904978283854_8832316293663174533_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ1MzYwMTI5OTgwMjg2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=-yKAYNHIYPkQ7kNvwFjKZgF&_nc_oc=AdqCNtztwtX5J0LmaSqqWGxog-4Fv-yq8WiUPp-CLAKs7E3EcNrjJI3IvpJccwwEyqOEMlvWZtzovTgHyWYmqFQI&_nc_zt=23&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_gid=2Pz5v8I-NM4J14pD0BubxA&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXjhYxs7KHMduU2e5wzyGmBT6NHslAn48vcGlLEccA9JA&oe=6B1AA2B8",
+      "thumbnail": "https://instagram.fbrs5-1.fna.fbcdn.net/v/t51.82787-15/942016043_18354904978283854_8832316293663174533_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ1MzYwMTI5OTgwMjg2Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=-yKAYNHIYPkQ7kNvwH02qW-&_nc_oc=AdoE2bdoZuWAfavrf7RY5EMy4DOV1dZ_uKu8KdOTYRnfFe4I4MgjvVP_LV2FwwcTeGgJlMzvXnIzygg1EXTgk2jK&_nc_zt=23&_nc_ht=instagram.fbrs5-1.fna&_nc_gid=ZJzqBKH9oUz1JFGOlNDSPA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWhFeBkaY2OdzKwVVJeXOrWSWrMcw4CZ-FMlh8YaprOgw&oe=6B1BF438",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-05T13:01:30.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 44,
+        "likes": 51,
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "클래식 스트라이프 신제품을 캐러셀로 보여주고 '산뜻한 리듬·편안함' 감성 카피로 착용감을 자극한 무드형 제품 소개",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -139,18 +189,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgkUy2RESoj/",
-      "thumbnail": "https://scontent-waw2-1.cdninstagram.com/v/t51.82787-15/942805072_18354904078283854_7398663434724370426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ0OTY5OTU5MDY0NDA4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=uqQJkXrh1Z8Q7kNvwHa0ME6&_nc_oc=Adp8m_2RTc0RC7C6KPWh0tyba-KPkB7b4oeJlCtW3tQwxkdl_6zHlqTH-Nu1_VenZoQHZQZ1_DabE68rOrpJCHcl&_nc_zt=23&_nc_ht=scontent-waw2-1.cdninstagram.com&_nc_gid=H6qWPj9qPYY62nrB170rwg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWOnOFs3V-0yrEpUO8yod6Ti7g-MlLPMeBxMSVFM22feA&oe=6B1AA96E",
+      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/942805072_18354904078283854_7398663434724370426_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NTQ0OTY5OTU5MDY0NDA4Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=fC7KyELvKXIQ7kNvwEPFA9m&_nc_oc=Adr7U6Y3hv6dcd3_TDrwt_8aE0FfQ9a8EOLeSdfjWCA2fUcNqOoRnHcuKJExznF2TRk&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=tcSdIYnran57UPU65kIY_g&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVmtfYJ7xCXh9t_0yxUPYK2O6B8qcMRWJ8MA9d0XGV4ow&oe=6B1BFAEE",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-05T12:53:40.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 17,
+        "likes": 18,
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "Cozy 컬렉션 캐러셀, '가볍게·편안하게' 감성 카피로 착용감을 감각적으로 전하나 후킹·참여 장치 부재",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -164,18 +214,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgfNkC8ERNA/",
-      "thumbnail": "https://scontent-atl3-2.cdninstagram.com/v/t51.82787-15/939694557_18354670258283854_8717740089816310730_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDAwODEwNTIwMDkyNDI0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=KqO8Z4GlUj8Q7kNvwFI4fCW&_nc_oc=Adrxa34pKcqsx4b4ApxQdpWq_oAM92jxJyyXPpco77VmIUYIyk0itT4e-5FObzSicfS-W4uQOMUP_TEEJ2cWUgyA&_nc_zt=23&_nc_ht=scontent-atl3-2.cdninstagram.com&_nc_gid=G6fHkUy9bzwGPAkD0EYIzQ&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXAZq_JIRSqk8mFcZPGPcFPBqJNmiBTR24TL-9lq7hEuQ&oe=6B1AB28D",
+      "thumbnail": "https://scontent-muc2-1.cdninstagram.com/v/t51.82787-15/939694557_18354670258283854_8717740089816310730_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDAwODEwNTIwMDkyNDI0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=TadIcPzFEVEQ7kNvwH_Ujcu&_nc_oc=Adq8L98Jhx9Al2-Q9F3ocOSnbDg-Q1n-QLMbn1EORR5xmKB4VMd4NkIkV0G533rXNkQh84WuX-p1Vk-yEi_0jbrJ&_nc_zt=23&_nc_ht=scontent-muc2-1.cdninstagram.com&_nc_gid=-y8Z59FU8oT8u3N26yzGLg&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUJBCg0nBgB6IT5p3BQe2jgZ_X-ZSirJW0AwZuACRekvw&oe=6B1C040D",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-03T13:14:17.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 81,
+        "likes": 82,
         "comments": 9
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "기부 캠페인 결과를 숫자와 참여자 이름 캐러셀로 공유해 커뮤니티 소속감과 브랜드 신뢰를 쌓는 결산형 포스트",
         "hook_type": "스토리형-여정(지금 무슨 일이)",
@@ -189,7 +239,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgbnS0Rkd1B/",
-      "thumbnail": "https://instagram.fktw4-1.fna.fbcdn.net/v/t51.82787-15/938644948_18354508426283854_1648552135936522328_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjk5NzY0MjU1NTc2NzkxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BDjAWjwEyv0Q7kNvwG1xV0Q&_nc_oc=Adp1S1ioQSxDksXf-zGZ34ZyUsXrORa37BSqwJWleQGtK7VSe9e-O2hi6rHMht66fzM&_nc_zt=23&_nc_ht=instagram.fktw4-1.fna&_nc_gid=gyqaMkcxsM5g0BAOMEn6gw&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVufxjbvHLJ3XalhzUdclzs0PYsAkXyY_irSjYPJEPTFA&oe=6B1AAD29",
+      "thumbnail": "https://instagram.fman8-1.fna.fbcdn.net/v/t51.82787-15/938644948_18354508426283854_1648552135936522328_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA0Mjk5NzY0MjU1NTc2NzkxNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BDjAWjwEyv0Q7kNvwECfPjc&_nc_oc=AdrIo90QOpjLIXPfylH2xMnDVXm3RmezNKyKwWAtDSU9YXJaBJ96sgn2gs75UuPqygPEsLvdf_qTcndJ2xLRdu9y&_nc_zt=23&_nc_ht=instagram.fman8-1.fna&_nc_gid=oTPiAX7S-lE4NzHj0us8mA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVHLQagI7F5IeQNrfnJv9QjMEW1mAbXjvWPCb_8vDhelg&oe=6B1BFEA9",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-12-02T03:42:09.000Z",
@@ -200,7 +250,7 @@
         "comments": 2
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "먼슬리 에디션 두 디자인을 고객(버디즈) 실착 수영 순간 캐러셀로 엮어 감성 무드와 사회적 증거를 동시에 전달",
         "hook_type": "비주얼형-압도적 풍경",
@@ -214,18 +264,18 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgXDLK6kQ2W/",
-      "thumbnail": "https://instagram.fman8-1.fna.fbcdn.net/v/t51.82787-15/934638436_18354267919283854_8217478992983561501_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcxMDU5NzExMTYwMDEyMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=ZvksAag0X84Q7kNvwFQnpAo&_nc_oc=AdocgvdE0QlopjWs0-sShyBT77EY9rPvIWM9qLOB118C4msJjNr7zvELfjMHEWXTMVU5A_4opYqqeCuzqazbRDb0&_nc_zt=23&_nc_ht=instagram.fman8-1.fna&_nc_gid=8e82ESziylGFmnKcfGMIFg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV9biJof8lU--YcmdmsjhPu4JkudEpLwHq3GbwZktJxbA&oe=6B1AA5DD",
+      "thumbnail": "https://instagram.fein1-2.fna.fbcdn.net/v/t51.82787-15/934638436_18354267919283854_8217478992983561501_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTcxMDU5NzExMTYwMDEyMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=ndxcn-V5GI8Q7kNvwGG3ijp&_nc_oc=AdryXXq8oahuGt17EXM7zBxh2vcwyHsOd7QCbs1glj5m2PN7o2cxv64ghztSSZVup_Y&_nc_zt=23&_nc_ht=instagram.fein1-2.fna&_nc_gid=f6dl1IBk41EuJ1KoiPAYfQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVToXFHLegJxqTY0PZIGxFq6UJSfL5EW0LlNFo5Jk_grg&oe=6B1BF75D",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-30T09:09:35.000Z",
       "owner": "oompaa.world",
       "coauthors": [],
       "metrics": {
-        "likes": 191,
+        "likes": 196,
         "comments": 5
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "겨울 '추워도 수영 가야지' 공감 밈을 콜라보 수모 캐러셀로 풀어낸 시즌 공감형 신제품 소개",
         "hook_type": "스토리형-여정(지금 무슨 일이)",
@@ -239,7 +289,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgWeROlkXz0/",
-      "thumbnail": "https://scontent-bcn1-1.cdninstagram.com/v/t51.82787-15/936993526_18354248035283854_2560499289934985794_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU1MDI5NTA2NTg2MzY4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=NTCKlqLDBoEQ7kNvwH6vTJ6&_nc_oc=AdrDCxn7ppts39lg6ykW4xOHZ2udSqqyWPEvd19C7iYPmJ_3pLoicvpFHO8Gc7_Na4g&_nc_zt=23&_nc_ht=scontent-bcn1-1.cdninstagram.com&_nc_gid=BuoDD0IMv_XmRvIDIAbjhg&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWowjagk2B1slImLpvRAKDdI5CGdExWYjsIuPmRppG5DA&oe=6B1A9979",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/936993526_18354248035283854_2560499289934985794_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MTU1MDI5NTA2NTg2MzY4MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=z8lKh0Gjv7gQ7kNvwGCVfDL&_nc_oc=AdprC5VxcTvhwuVwMWWXmjr5SfTmUZz2VfeyvfJmc9-2zDeSML9JeLMFW5X_XeDk-L0&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=SZEDCMg2PY1dymrU5czdyQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWDtDBGgN49NanfPBQIajSsh0eSVl5W3l0LLIfsSh4iyw&oe=6B1BEAF9",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-30T03:47:06.000Z",
@@ -250,7 +300,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "새벽 물안개 감성의 시적 캡션과 하늘빛 플로럴 캐러셀로 피부톤 보정 효과를 감각적으로 소구",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -264,7 +314,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgRlhslkdc_/",
-      "thumbnail": "https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/934072113_18353952526283854_5772143853324248171_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDE3NTMxNDgxMzY1MzU1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=9tMuvactI0oQ7kNvwFQqdIF&_nc_oc=Adpr1cJVMyy66bxYHJEbIX_FutBTkGURQ0hQWTsoYyRzvwoLEAosxG4y6m4lO1e_rM0&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_gid=CfW9zTeAeLH1cpWeJu59SQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWepU__apaP5xLgwZWfSovicfRxJD1PqjMMOA2jUtwNqw&oe=6B1AC192",
+      "thumbnail": "https://instagram.ftij6-1.fna.fbcdn.net/v/t51.82787-15/934072113_18353952526283854_5772143853324248171_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0MDE3NTMxNDgxMzY1MzU1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=9tMuvactI0oQ7kNvwHxleq2&_nc_oc=AdoJ6l2Kx-8_VPq8npIyQWqXOQPue4hFi_Lb3C5n5lxXx1Gh4nPU8y2LrNR1FaJpGu8&_nc_zt=23&_nc_ht=instagram.ftij6-1.fna&_nc_gid=noS3hxKeSx-ih2zW3rKHtg&_nc_ss=70389&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXqpGdjiOKDlyuBTSUxbV7c4B-GkdjLM1kSPWqQykMv3A&oe=6B1C1312",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-28T06:14:18.000Z",
@@ -275,7 +325,7 @@
         "comments": 2
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "꽃잎·나비·물안개 감성 무드로 수모까지 맞춘 단아한 스윔룩 세트를 캐러셀로 보여주는 비주얼 컬렉션 소개",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -289,7 +339,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgNLvZ2kYg6/",
-      "thumbnail": "https://instagram.fsyd12-1.fna.fbcdn.net/v/t51.82787-15/930663739_18353712031283854_4244270671198833473_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODkzNTYyNDk0MDg1NDAzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BlpDshH9bbYQ7kNvwHDnXdi&_nc_oc=Adr5gDJ6JbDIYL5KCHbCfj7nzmxbSIwgLFekKCaNeOYVFihsbqmAgfeu4zYUPduA4yXVcL0qrvK7oddmgE6m3upw&_nc_zt=23&_nc_ht=instagram.fsyd12-1.fna&_nc_gid=t_xjHaeSeaJK1bCU40JfVQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXTbUBScVheRgHv1mPMo6DGn6n2hJ3Z3riuN80KXbEsmw&oe=6B1A9A04",
+      "thumbnail": "https://instagram.fcac6-1.fna.fbcdn.net/v/t51.82787-15/930663739_18353712031283854_4244270671198833473_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODkzNTYyNDk0MDg1NDAzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=BlpDshH9bbYQ7kNvwFm0bm8&_nc_oc=AdqD7B92V9PEFDm_RNrDvu-wY6qfkLOI_rEhrlQFHnVpn5qkAbl0V7DZoKP1BtgwwOc&_nc_zt=23&_nc_ht=instagram.fcac6-1.fna&_nc_gid=BKw1LXZG8aWgYGTnXDdWlQ&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQU-occTUgEHXZhnGSF2KGSoTYo7t343ZXcdPyaUE5IUFw&oe=6B1BEB84",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-26T13:12:02.000Z",
@@ -300,7 +350,7 @@
         "comments": 6
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "4주년 기부 캠페인 '1m의 다정함' 속편을 캐러셀로 예고, 수영 기록 인증을 연말 선물 기부로 잇는 참여형 기획",
         "hook_type": "스토리형-여정(지금 무슨 일이)",
@@ -314,7 +364,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgG-xIpkVFU/",
-      "thumbnail": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/928715173_18353395657283854_6217562858757129583_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzE4OTY1ODU1ODc5MTkzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=6G9OAMZ5KDsQ7kNvwHR1t5L&_nc_oc=AdrGmzyo8kVDDM2CjgiRuUnICZj77VoqAb3JvTXzExdZ8LzxR1d_NxaVPPJVzVeI93jWuk72NCQ_ZESAipRV3VWe&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=63sgQsvPK8u9kcKQ-7-LXQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVB2qR1Jxj3iTnM9idfaIZtyi1jEgA39z43PzTkMxLcMA&oe=6B1A9735",
+      "thumbnail": "https://scontent-icn2-1.cdninstagram.com/v/t51.82787-15/928715173_18353395657283854_6217562858757129583_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzE4OTY1ODU1ODc5MTkzMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=6G9OAMZ5KDsQ7kNvwECJ7Dn&_nc_oc=AdpKX4vmiBpmmOA26MKrjuA422bNfzXeWVUuC0buVeoLTqBHRTZatBy9jbWQkkY7MSY&_nc_zt=23&_nc_ht=scontent-icn2-1.cdninstagram.com&_nc_gid=ycQmc5pwFEhonROaMF-XdQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUNs_p9qY-8YEUIEXcLBr9BztbpGwD05YinpVwtk1LQ7Q&oe=6B1BE8B5",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-24T03:23:13.000Z",
@@ -325,7 +375,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "두 블루 컬러웨이를 '물안개·밤물결' 감성 비유로 대비한 캐러셀, 취향 질문으로 댓글 참여 유도",
         "hook_type": "호기심형-질문 던지기",
@@ -339,7 +389,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DgEK85tkVLE/",
-      "thumbnail": "https://instagram.flba3-2.fna.fbcdn.net/v/t51.82787-15/921013260_18353254948283854_5085495404723030467_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjM5OTE5NTU1OTk3MzQxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=yFpN25wfiwsQ7kNvwGDxlcg&_nc_oc=AdqFlqlYBqBgijtLc0uDWHC_163XXmXpb6HP3jAhJ3gTcwl56Sbn5d9o3C2gGFfbBNDZjglKFELYGS95PrO87PLV&_nc_zt=23&_nc_ht=instagram.flba3-2.fna&_nc_gid=lOWGBXZ1sJMSIb6wnDAW2A&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVxZNBJ5yuDfk2jpqLoSxt3pFpFGrC_92LzfWRlowuCAA&oe=6B1AA7F6",
+      "thumbnail": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/921013260_18353254948283854_5085495404723030467_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjM5OTE5NTU1OTk3MzQxOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=yFpN25wfiwsQ7kNvwGDlb10&_nc_oc=Adr34TumvyK7q2xcYQCPflRm2V6jKecHL9b9rKteETutnQCPWxX-Nt-waVo8vd1MWCA&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=qxJUfhDAhbCWaEg1RDDL3g&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVD6QSE-ih4DxYi-tcmsPeNb5l_gWBcx1i00sbybI0pJQ&oe=6B1BF976",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-23T01:11:58.000Z",
@@ -350,7 +400,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "달빛 물결 위 나비 모티프를 감성 캡션으로 풀어낸 컬렉션 무드 캐러셀, 정보보다 분위기로 스크롤 정지 유도",
         "hook_type": "비주얼형-압도적 풍경",
@@ -364,7 +414,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Df_k2Qhkdal/",
-      "thumbnail": "https://scontent-lax3-1.cdninstagram.com/v/t51.82787-15/914715052_18352993123283854_101746378081739924_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTEwNTAwNDEyNDkzNTE3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=sVPoeEvynBAQ7kNvwErFy8W&_nc_oc=AdpXbVWSElDjdhWw3I1yHajpGgV2PmznyOwSaJ7iXaW5Z7jXxZxEYkQLNwFDGSJHBU5PhcMRWZE4P0RNYXyXSpQ4&_nc_zt=23&_nc_ht=scontent-lax3-1.cdninstagram.com&_nc_gid=nD0QZzEdSktsCwenSES_Fg&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVN_ZDCEzR0qhd56Ck6uOIeKMFF9ZiVnLgdU6ocTD0k1Q&oe=6B1A9808",
+      "thumbnail": "https://instagram.foka1-1.fna.fbcdn.net/v/t51.82787-15/914715052_18352993123283854_101746378081739924_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNTEwNTAwNDEyNDkzNTE3NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=sVPoeEvynBAQ7kNvwFZ3tJa&_nc_oc=AdoSDoBAVP7LESoo9gLGylRZok541oaT_FiOi7vn6EMkTOX-SG482_peE5y5_irNv4U&_nc_zt=23&_nc_ht=instagram.foka1-1.fna&_nc_gid=bS9fdM3HyzT-66mcUy3Q1w&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWpDo6bGt9w5lcrm06TMPZ2JnJiNAHqJQ-poDoeDdyihA&oe=6B1BE988",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-21T06:22:03.000Z",
@@ -375,7 +425,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "두 가지 푸른빛 수영복·용품 매치 캐러셀로 감성 무드를 보여주고 할인 혜택으로 구매를 유도",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -389,7 +439,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Df8qo6MkWJu/",
-      "thumbnail": "https://instagram.fpoz3-1.fna.fbcdn.net/v/t51.82787-15/914615145_18352837936283854_589772733598978807_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDI4NjY3Nzc3MzI4NDEyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=cdAGfJJBycgQ7kNvwEAdog6&_nc_oc=AdrftnbczbInWG10P-RHgwhXppuWj0-wVng84x7Kk24FzgFj-Mz0yLixUJPzDrm8Drw&_nc_zt=23&_nc_ht=instagram.fpoz3-1.fna&_nc_gid=8ts1EwR8LJ7e4DY2qNYcPQ&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWDH5E4ooUwCUSvjM06pKP9ahDlDh-hAuf5eeTXSHzNeA&oe=6B1AA2EF",
+      "thumbnail": "https://scontent-ams2-1.cdninstagram.com/v/t51.82787-15/914615145_18352837936283854_589772733598978807_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDI4NjY3Nzc3MzI4NDEyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi5BUyJ9&_nc_ohc=cdAGfJJBycgQ7kNvwH8Nnz8&_nc_oc=AdpQNrcNML6gvZLNeoWP9eGXjNj5GCWr7vub5hNEmDXRCl6Ms8LzIazQz4rdTnbZprQ&_nc_zt=23&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_gid=ItERzRRpqWHKZAVu4iC3-Q&_nc_ss=70789&_nc_ct=FQQ1CCw8FQgVAiUEAAAA&oh=00_AQXc7nh_0lTELMy3gSI7XcooRC8dZtk8GcH-a4ferpgEcQ&oe=6B1BF46F",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-20T03:14:56.000Z",
@@ -400,7 +450,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "푸른빛·곡선 감성 무드 캡션의 캐러셀로 절제된 우아함을 연출했으나 참여 유도 장치가 없어 댓글 0",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -414,7 +464,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Df8pTxOERIV/",
-      "thumbnail": "https://scontent-waw2-2.cdninstagram.com/v/t51.82787-15/911052864_18352837030283854_4150474922087788220_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDI4MDc1ODY0NTgyMzIzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=uSxTLakNGCEQ7kNvwHVM7pw&_nc_oc=Adpao7GFI6--RSMh_t1Kg3i3UAPRMpQtV_diPySQm0KQqgx8aKHV0DXpOyfG7Rp0SX0&_nc_zt=23&_nc_ht=scontent-waw2-2.cdninstagram.com&_nc_gid=VzzhsC_CazG1HPiq2YskJg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUAQ7HwQcXAAaF0mqyPRUcPIxU4Ee-38Pjy_gIyG1FygA&oe=6B1AB41A",
+      "thumbnail": "https://scontent-syd2-1.cdninstagram.com/v/t51.82787-15/911052864_18352837030283854_4150474922087788220_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDI4MDc1ODY0NTgyMzIzMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=uSxTLakNGCEQ7kNvwHrL97p&_nc_oc=AdpCNVWu0eNajr0oCPyXzOlcZJSH5efSYIupW38jNBsi8Z7-ezBzgyKY2yMeUlXsZEU&_nc_zt=23&_nc_ht=scontent-syd2-1.cdninstagram.com&_nc_gid=YphDONeCv8hQP86Kk4esNg&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXoJJe6kjQ--u16XIQSPnPuBkLtGuTb3S_VzQHAxN3zNA&oe=6B1C059A",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-20T03:03:18.000Z",
@@ -425,7 +475,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "'물안개' 컬러네이밍과 새벽 물가 감성 카피로 하늘빛 플로럴 수영복의 투명한 무드를 전하는 컬러 스토리 캐러셀",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -439,7 +489,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Df8pLeSkYIp/",
-      "thumbnail": "https://instagram.fktw5-1.fna.fbcdn.net/v/t51.82787-15/912567801_18352836604283854_1519654948946285959_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDI3OTExOTM2MDc3NzEwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=Z4_KxNZMbQcQ7kNvwGRlbfY&_nc_oc=Adr-i98rp0p_SGrUPrurlwLdkgPmzFmv653-bwefQ-SISWgD7uF-UgNwWdfEWH6fb3M&_nc_zt=23&_nc_ht=instagram.fktw5-1.fna&_nc_gid=BWtK8ohejSVRKtK00Ic1YQ&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVqJlgb001naPJe5xrFP3-8W6kEPSMYWunHo_27GxNC8w&oe=6B1AA87C",
+      "thumbnail": "https://scontent-itm1-1.cdninstagram.com/v/t51.82787-15/912567801_18352836604283854_1519654948946285959_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNDI3OTExOTM2MDc3NzEwOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=Z4_KxNZMbQcQ7kNvwHzHVnb&_nc_oc=AdoVGmwmez8jiYOYRldrBZ8mHotLy67qDx_ai-zgdF7CME7r2L2kFHv8zGGs257Sh2RM1eXcoi3d95Ax-O_2M24r&_nc_zt=23&_nc_ht=scontent-itm1-1.cdninstagram.com&_nc_gid=S8YvMr7dHKa8iiQuWfxuLA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQXDDouH2R0IkqrAWBU7MwJoJPY1nLrTL2H6I8fw-MIZAA&oe=6B1BF9FC",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-20T03:02:10.000Z",
@@ -450,7 +500,7 @@
         "comments": 0
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "'밤물결' 컬렉션명과 달빛·물결·나비 시적 묘사로 패턴 무드를 감각적으로 전하는 캐러셀",
         "hook_type": "비주얼형-ASMR·감각 자극",
@@ -464,7 +514,7 @@
       "media_type": "IMAGE",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Df6mfP4R9Eh/",
-      "thumbnail": "https://instagram.fitp3-1.fna.fbcdn.net/v/t51.82787-15/906062235_18352728580283854_6762640900820606442_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzcwNTY4OTM4NTI1OTI5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=RUEm6YW8fyoQ7kNvwGcsrU-&_nc_oc=AdoAaLDGPeP257C_leeJN-oMkwMiRduJ81g3eqqoIpSB5MnchEaYqaatwjulaM8f750&_nc_zt=23&_nc_ht=instagram.fitp3-1.fna&_nc_gid=z2TYD9IjRwaaGdMa-KS0zA&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQV-0nAfErXAOo36rilG0H2RcfkkMuGrufFE-tIwSwcFiQ&oe=6B1A9AB4",
+      "thumbnail": "https://scontent-man2-1.cdninstagram.com/v/t51.82787-15/906062235_18352728580283854_6762640900820606442_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzcwNTY4OTM4NTI1OTI5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=a_yMPzVvYxkQ7kNvwF3FCIv&_nc_oc=AdprELGcwWYrTZog566xAu7azyxuur1GDMvutrHayS5PBPHej0oSPAl1cTU-ZIezzYWpULiD1ZBzuXgZwhkRO08o&_nc_zt=23&_nc_ht=scontent-man2-1.cdninstagram.com&_nc_gid=dtdNJaldW0wOm5LqYEgoig&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQURNc0jf4ciQXo52v0IXlsVx-LgSSOCubRWLBfNi2Le4Q&oe=6B1BEC34",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-19T08:01:09.000Z",
@@ -475,7 +525,7 @@
         "comments": 2
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "주차별 페스타 신상 드롭을 '와르르 쏟아진다'로 후킹, 원단 개선과 더블할인 혜택으로 구매 전환 유도",
         "hook_type": "호기심형-예상밖 발견",
@@ -489,7 +539,7 @@
       "media_type": "IMAGE",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Df6OTT1RrW3/",
-      "thumbnail": "https://instagram.flhr14-1.fna.fbcdn.net/v/t51.82787-15/914505650_18352712008283854_7072782718293788833_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzU5OTMxNTg3OTgzNTA2Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=-3Zcq4q4HZ8Q7kNvwFEDLAz&_nc_oc=Adr_kYE035nqlxxtYTgF0mML00bcGmcxhvnNovBBEbCVnQcAYKyS_DWvaF9UwU2YeT2FQgVo4Wg_kC8cjOInq_uy&_nc_zt=23&_nc_ht=instagram.flhr14-1.fna&_nc_gid=qcbT2tCfp3qGnklgyR3_gw&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQVWJ6AwQ4CPxl_6Qetp8hEBITMR7TBzTvQ3TjOVunvToA&oe=6B1AA60D",
+      "thumbnail": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-15/914505650_18352712008283854_7072782718293788833_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzU5OTMxNTg3OTgzNTA2Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA4OC5zZHIucmVndWxhcl9waG90by5DMy5BViJ9&_nc_ohc=24VuhxLj8T0Q7kNvwGZ7pUX&_nc_oc=Adofsb2EGX_XKCN6qIpKWrZnt4l15osC2Ce-NnEo4j3TAc_MLg_bntlygVv6bi867onDjBXu5RxHBzqXP0mVhXME&_nc_zt=23&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_gid=wSKNlFvG9KkRXWlBaD2ifg&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQX3Jh0l3duYMQrV2v5sipsGPw_JAUA-n-Q67NHDiw3-Cg&oe=6B1BF78D",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-19T04:29:15.000Z",
@@ -500,7 +550,7 @@
         "comments": 3
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "주차별 페스타 시리즈 3주차 신상 드롭을 내용 비공개 티저로 예고해 기대감과 재방문을 유도",
         "hook_type": "호기심형-비밀",
@@ -514,7 +564,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/Dfyv_3SkdZu/",
-      "thumbnail": "https://scontent-gmp1-1.cdninstagram.com/v/t51.82787-15/894461028_18352257052283854_8495914572344043344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTQ5NDg4MDY0NzEwOTczMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMi5BUyJ9&_nc_ohc=4HZJZrNf16gQ7kNvwGjteOd&_nc_oc=AdqwPvdrGHFR_Y-WiRbQsaSid3te6t_jWZgpwDf0bh22ovBycefPNZFnsO-KqL5Oxz8&_nc_zt=23&_nc_ht=scontent-gmp1-1.cdninstagram.com&_nc_gid=f8V1eG6rcMOXVBfnSpLfxQ&_nc_ss=70789&_nc_ct=FQQ1CCw8FQgVAiUEAAAA&oh=00_AQWjr-m096kEUbXiF2qRqvCtn0QdHzlpoAap_dPQ0hEv7w&oe=6B1A917A",
+      "thumbnail": "https://scontent-atl3-1.cdninstagram.com/v/t51.82787-15/894461028_18352257052283854_8495914572344043344_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMTQ5NDg4MDY0NzEwOTczMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=4HZJZrNf16gQ7kNvwGuowc0&_nc_oc=AdpUD2KP1XDwStUscGdS0qeFwjcjSe9Emt93bnd5L15uB9U6XNl2vl0VyIvtAyid7-nLMJWjoESKsK2tGEylgMjW&_nc_zt=23&_nc_ht=scontent-atl3-1.cdninstagram.com&_nc_gid=awU9j5moyqiUL0zjGfEAqg&_nc_ss=70b8c&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUu1t4CaZ0meyZSgvK6p7nIMwq8EUCaBR661hzfGgGJIw&oe=6B1C1B3A",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-16T06:49:21.000Z",
@@ -525,7 +575,7 @@
         "comments": 11
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "법정 판결 콘셉트로 수영복 추가 구매 죄책감을 '무죄' 선고하는 캐러셀, 세일 마감 D-1 긴급성 결합",
         "hook_type": "호기심형-예상밖 발견",
@@ -564,7 +614,7 @@
       "media_type": "CAROUSEL_ALBUM",
       "product": "FEED",
       "permalink": "https://www.instagram.com/p/DfeXWgPkTmD/",
-      "thumbnail": "https://instagram.frtm1-3.fna.fbcdn.net/v/t51.82787-15/892173649_18350816293283854_7966852331690519163_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNTc1NTIzNzkxODE3NTI0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=YgzoTXtUr-cQ7kNvwFndVg9&_nc_oc=AdpX40t8XfULtUkU2EDMgNsXdwdnZWPciqT0igpV16vx9RJiLXBcMSOpHNtEf7TcL2Y&_nc_zt=23&_nc_ht=instagram.frtm1-3.fna&_nc_gid=wdCb8NwTzkgo_00GX3crxA&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQUYMp-h9RZ0PjJbs7YLMRJXI3VmMaFMFTQtNEpbo9ateA&oe=6B1ABC01",
+      "thumbnail": "https://instagram.fmel19-1.fna.fbcdn.net/v/t51.82787-15/892173649_18350816293283854_7966852331690519163_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAyNTc1NTIzNzkxODE3NTI0Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHIuMTA4MC5zZHIucmVndWxhcl9waG90by5DMy5BUyJ9&_nc_ohc=YgzoTXtUr-cQ7kNvwFdHKmi&_nc_oc=AdocqV0iBNabVWx2z0wgJzIPUXn4sf_eKmL6OrMW7JVOoWpMG2lEYmQ5Mg3NT84H2r8&_nc_zt=23&_nc_ht=instagram.fmel19-1.fna&_nc_gid=5yvG9amEMV-qLlM_KSE36w&_nc_ss=70789&_nc_ct=FQQ1Ciw8FQgVAiUEAAAA&oh=00_AQWXimKEwrW-RWe7EM5wc9m5amMKlbo_p2-dFidaf16K1A&oe=6B1C0D81",
       "video_url": null,
       "duration": null,
       "posted_at": "2026-11-08T08:49:11.000Z",
@@ -575,7 +625,7 @@
         "comments": 3
       },
       "frozen": false,
-      "metrics_updated_at": "2026-12-06T12:24:25.941010+09:00",
+      "metrics_updated_at": "2026-12-07T12:45:11.422142+09:00",
       "analysis": {
         "one_liner": "할인 D-5 카운트다운에 베스트템과 원단 3종 착용감 비교를 묶어 저장·장바구니를 유도한 캐러셀",
         "hook_type": "가치형-지름길·꿀팁",
@@ -4070,42 +4120,6 @@
       "frozen": true,
       "metrics_updated_at": "2026-07-22T05:38:49.306593+09:00",
       "thumb_local": "thumbs/oompaa.world/DXwElUrEV0F.webp"
-    },
-    {
-      "post_id": "DXn2ZijEaag",
-      "caption": "여러분에게 수영은 어떤 의미인가요?\n건강한 신체의 변화, 일상의 즐거움, \n하루를 버티게 해준 힘까지. \n수영이 여러분에게 전해준 긍정적인 변화와 행복한 추억을 \n자유롭게 공유해주세요.\n\n✸ 참여기간\n4.27(월) - 4.30(목)\n\n✸ 참여 방법 \n댓글로 ‘나에게 수영은 ( )이다’를 완성하고, \n수영이 주는 긍정적 변화나 기억에 남는 순간을 공유해주세요.\n\n✸ 참여 혜택\n- 움파 4주년 로그북 ‘매일의 물결, 우리라는 연결‘에 기록\n- 베스트 스토리(3명) 움파 공식몰 적립금 5만 원 지급",
-      "media_type": "CAROUSEL_ALBUM",
-      "product": "FEED",
-      "permalink": "https://www.instagram.com/p/DXn2ZijEaag/",
-      "thumbnail": "https://scontent-mxp2-1.cdninstagram.com/v/t51.82787-15/683428337_18319468291283854_2820741104647132493_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&ig_cache_key=Mzg4NDMxMjM1NTAzNTc2MzIzOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkNBUk9VU0VMX0lURU0ueHBpZHMuNzIwLnNkci52aWRlb19kZWZhdWx0X2NvdmVyX2ZyYW1lLkMzIn0%3D&_nc_ohc=R-jpuXz4JS0Q7kNvwHc45h7&_nc_oc=Adpa9JiproDcL8iaTOFRYvHMj6sYBJOQBGKCBWdItJw5-56Lt_X_QATGTe49SuOtdcE&_nc_zt=23&_nc_ht=scontent-mxp2-1.cdninstagram.com&_nc_gid=mhau3WSkAo1DVxeaEjj_fA&_nc_ss=72a8c&oh=00_AQFg4-j3rOQOqtFRcNYu-yOZpkEWxiv9rEW0Ww6KJRfMYQ&oe=6A79BECB",
-      "video_url": null,
-      "duration": null,
-      "posted_at": "2026-04-27T05:02:29.000Z",
-      "metrics": {
-        "likes": 148,
-        "comments": 53
-      },
-      "frozen": true,
-      "metrics_updated_at": "2026-07-22T05:38:49.306593+09:00",
-      "thumb_local": "thumbs/oompaa.world/DXn2ZijEaag.webp"
-    },
-    {
-      "post_id": "DXi0cH1Eaex",
-      "caption": "수영 기부 챌린지💫 1m의 다정함\n\n수영장에서 우리가 매일 그려낸 물결이 수영장 밖 누군가의 일상을 지켜주는 힘이 될 수 있을까요? ⠀ 움파의 4주년을 축하하며 받은 사랑을 모아 더 먼 곳까지 닿을 수 있는 다정한 연결을 시작하려 합니다. ⠀ 여러분의 힘찬 스트로크가 누적될수록 여성 청소년의 내일은 더 선명하고 건강하게 빛날 거예요. 혼자라면 작은 물결이지만, 함께하면 커다란 파동이 됩니다.\n\n✿ 참여기간 : 4.25(토) - 4.30(목)\n✿ 중복 참여 가능\n\n자세한 참여방법은 게시물을 통해 확인해주세요✨",
-      "media_type": "CAROUSEL_ALBUM",
-      "product": "FEED",
-      "permalink": "https://www.instagram.com/p/DXi0cH1Eaex/",
-      "thumbnail": "https://instagram.fbcn13-1.fna.fbcdn.net/v/t51.82787-15/681272854_18319160125283854_2310323671577337133_n.jpg?stp=dst-jpg_e35_p1080x1080_sh2.08_tt6&_nc_ht=instagram.fbcn13-1.fna.fbcdn.net&_nc_cat=110&_nc_oc=Q6cZ2gHVQnKw9dK418GyJH6kgKDyGUcR5v74Ey8BeB0nRzgBoirr84Pk4Xio-dazubkooNY&_nc_ohc=4jE3TkurK_sQ7kNvwHMkn54&_nc_gid=f8MrZDLWZyjbrYn2GqkQmw&edm=ADp7STQBAAAA&ccb=7-5&oh=00_AQGuxXREyVzosfmfXPHZHAdz-T_rS9zUiWOdjUCEpLMonQ&oe=6A79CBBE&_nc_sid=c6f216",
-      "video_url": null,
-      "duration": null,
-      "posted_at": "2026-04-25T06:09:10.000Z",
-      "metrics": {
-        "likes": 137,
-        "comments": 8
-      },
-      "frozen": true,
-      "metrics_updated_at": "2026-07-22T05:38:49.306593+09:00",
-      "thumb_local": "thumbs/oompaa.world/DXi0cH1Eaex.webp"
     }
   ]
 }
